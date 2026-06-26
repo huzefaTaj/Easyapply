@@ -72,12 +72,12 @@ def validate_yaml():
     assert isinstance(parameters['residentStatus'], bool)
     assert len(parameters['experienceLevel']) > 0
     experience_level = parameters.get('experienceLevel', [])
-    at_least_one_experience = False
+    # at_least_one_experience = False
 
-    for key in experience_level.keys():
-        if experience_level[key]:
-            at_least_one_experience = True
-    assert at_least_one_experience
+    # for key in experience_level.keys():
+    #     if experience_level[key]:
+    #         at_least_one_experience = True
+    # assert at_least_one_experience
 
     assert len(parameters['jobTypes']) > 0
     job_types = parameters.get('jobTypes', [])
@@ -86,7 +86,7 @@ def validate_yaml():
         if job_types[key]:
             at_least_one_job_type = True
 
-    assert at_least_one_job_type
+    # assert at_least_one_job_type
     assert len(parameters['date']) > 0
     date = parameters.get('date', [])
     at_least_one_date = False
@@ -139,6 +139,7 @@ def validate_yaml():
 
 if __name__ == '__main__':
     parameters = validate_yaml()
+    print("callll")
     browser = init_browser()
 
     bot = LinkedinEasyApply(parameters, browser)

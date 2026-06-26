@@ -1,12 +1,12 @@
 # Add your LinkedIn email ID and password.
 # *** WARNING: KEEP THIS CONFIG OFFLINE ON YOUR PC AND DO NOT COMMIT/UPLOAD ***
-email: email@domain.com
-password: yourpassword
+email: email
+password: password
 
 # Anti-lock default is False to prevent your PC from sleeping to
 # allow bot to run uninterrupted. Set it to True if you wish  to
 # disable this functionality.
-disableAntiLock: False
+disableAntiLock: True
 
 # Set to True if you wish to search for remote jobs only.
 remote: False
@@ -18,46 +18,47 @@ lessthanTenApplicants: False
 # Set to True or False to suit your preference. Multiple True allowed.
 experienceLevel:
  internship: False
- entry: True
- associate: True
- mid-senior level: True
+ entry: False
+ associate: False
+ mid-senior level: False
  director: False
  executive: False
 
 # Set to True or False to suit your preference. Multiple True allowed.
 jobTypes:
- full-time: True
- contract: True
+ full-time: False
+ contract: False
  part-time: False
- temporary: True
+ temporary: False
  internship: False
  other: False
  volunteer: False
 
 # Set ONLY one as True to suit your preference.
 date:
- all time: True
+ all time: False
  month: False
  week: False
- 24 hours: False
+ 24 hours: True
 
 # Remove hash sign to add positions. You can add as many as you need,
 # but preserve formatting
 positions:
- #- First position
- #- A second position
- #- A third position
- #- ...
+#  - software engineer
+ - python developer
+#  - django developer
+#  - python 
 
 # Remove hash sign to add locations. You can add as many as you need
 # including adding 'Remote' as a location but first location must be
 # a valid country.
 locations:
- #- First location
- #- A second location
- #- A third location
- #- ...
- #- Remote
+ - India
+#  - germany
+#  - A second location
+#  - A third location
+#  - ...
+#  - Remote
 
 # Set to True if you are residing in the country of job
 residentStatus: False
@@ -90,7 +91,7 @@ posterBlacklist:
 # reuse manually uploaded CV for automating the task. Note: Prefer
 # a path without spaces, i.e. instead of "Me My" to "MeMy" or "Me_My".
 uploads:
- resume: C:\Users\myDirectory\Resume.pdf
+ resume: E:\IMP\Resume\HuzefaTajCv.pdf
  # Cover letter is optional
  #coverLetter: C:\Users\myDirectory\CoverLettter.pdf
 
@@ -129,10 +130,9 @@ checkboxes:
  # Have you completed the following level of education: DEGREE TYPE? Remove
  # applicable # signs (yes/no checkbox)
  degreeCompleted:
-   - High School Diploma
+   - Master's Degree
    - Bachelor's Degree
   # - Associate's Degree
-  # - Master's Degree
   # - Master of Business Administration
   # - Doctor of Philosophy
   # - Doctor of Medicine
@@ -145,16 +145,17 @@ checkboxes:
 universityGpa: 4.0
 
 # ------------ Additional parameters: salaryMinimum ---------------
-salaryMinimum: 65000
+salaryMinimum: 1200000
 
 # ------------ Additional parameters: languages ---------------
 languages:
- english: Native or bilingual # Allowed choices { None, Conversational, Professional, Native or bilingual }
+#  english: Native or bilingual # Allowed choices { None, Conversational, Professional, Native or bilingual }
+ english: Professional # Allowed choices { None, Conversational, Professional, Native or bilingual }
  # arabic: Conversational
  # french: Professional
 
 # ------------ Additional parameters: noticePeriod in weeks ---------------
-noticePeriod: 2
+noticePeriod: 0
 
 # ------------ Additional parameters: years of experience ---------------
 # How many years of work experience do you have ...? (whole numbers only).
@@ -164,85 +165,88 @@ noticePeriod: 2
 # value will be used as a fall-back input to additional questions.
 experience:
  # normal ones
- Accounting/Auditing: 0
- Administrative : 0
- Advertising : 0
- Analyst : 0
- Art/Creative: 0
- Business Development: 0
- Consulting: 0
- Customer Service: 0
- Distribution Design: 0
- Education: 0
- Engineering: 0
- Finance: 0
- General Business: 0
- Health Care Provider: 0
- Human Resources: 0
- Information Technology: 0
- Legal: 0
- Management: 0
- Manufacturing: 0
- Marketing: 0
- Public Relations: 0
- Purchasing: 0
- Product Management: 0
- Project Management: 0
- Production: 0
- Quality Assurance: 0
- Research: 0
- Sales: 0
- Science: 0
- Strategy/Planning: 0
- Supply Chain: 0
- Training: 0
- Writing/Editing: 0
- VBA: 0
- PowerBI: 0
- PowerQuery: 0
- Excel: 0
- PowerPoint: 0
- Word: 0
- SQL Server: 0
- Communication: 0
- Financial markets: 0
- Business: 0
- Financial services: 0
- Team leadership: 0
- Cash flow: 0
- Hedging: 0
- Treasury services: 0
- Microsoft Power BI: 0
- Accounting: 0
- Auditing: 0
- Financial modeling: 0
- Budgeting & forecasting: 0
- FP&A: 0
- PQE: 0
- Training & Development: 0
- #python: 0
- #selenium: 0
+#  Accounting/Auditing: 0
+#  Administrative : 0
+#  Advertising : 0
+#  Analyst : 0
+#  Art/Creative: 0
+#  Business Development: 0
+#  Consulting: 0
+#  Customer Service: 0
+#  Distribution Design: 0
+#  Education: 0
+#  Engineering: 0
+#  Finance: 0
+#  General Business: 0
+#  Health Care Provider: 0
+#  Human Resources: 0
+#  Information Technology: 0
+#  Legal: 0
+#  Management: 0
+#  Manufacturing: 0
+#  Marketing: 0
+#  Public Relations: 0
+#  Purchasing: 0
+#  Product Management: 0
+#  Project Management: 0
+#  Production: 0
+#  Quality Assurance: 0
+#  Research: 0
+#  Sales: 0
+#  Science: 0
+#  Strategy/Planning: 0
+#  Supply Chain: 0
+#  Training: 0
+#  Writing/Editing: 0
+#  VBA: 0
+#  PowerBI: 0
+#  PowerQuery: 0
+#  Excel: 0
+#  PowerPoint: 0
+#  Word: 0
+#  SQL Server: 0
+#  Communication: 0
+#  Financial markets: 0
+#  Business: 0
+#  Financial services: 0
+#  Team leadership: 0
+#  Cash flow: 0
+#  Hedging: 0
+#  Treasury services: 0
+#  Microsoft Power BI: 0
+#  Accounting: 0
+#  Auditing: 0
+#  Financial modeling: 0
+#  Budgeting & forecasting: 0
+#  FP&A: 0
+#  PQE: 0
+#  Training & Development: 0
+ python: 4
+ selenium: 4
+ reactJs: 3
+ django: 4
+ AWS: 3
  # default to put for any industry/skill that you did not list
- default: 0
+ default: 4
 
 # ------------ Additional parameters: personal info ---------------
 personalInfo:
  Pronouns: Mr.
- First Name: FirstName
- Last Name: LastName
- Phone Country Code: Canada (+1) # See Linkedin for your country code, must be exact according to the international platform, i.e. Italy (+39) not Italia (+39)
- Mobile Phone Number: 1234567890
- Street address: 123 Fake Street
- City: Red Deer, Alberta # Include the state/province as well!
- State: YourState
- Zip: YourZip/Postal
- Linkedin: https://www.linkedin.com/in/my-linkedin-profile
- Website: https://www.my-website.com # github/website is interchangeable here
+ First Name: Huzefa
+ Last Name: Taj
+ Phone Country Code: India (+91) # See Linkedin for your country code, must be exact according to the international platform, i.e. Italy (+39) not Italia (+39)
+ Mobile Phone Number: 123456
+ Street address: address
+ City: Surat # Include the state/province as well!
+ State: Gujarat
+ Zip: 395006
+ Linkedin: linkdin
+ Website: website # github/website is interchangeable here
  MessageToManager: "Hi, I am interested to join your organization. Please have a look at my resume. Thank you." # Keep message short and within the quotes. This is a testing feature and may not work.
 
 # ------------ Additional parameters: USA employment crap ---------------
 eeo:
- gender: None
+ gender: Male
  race: None
  veteran: None
  disability: None

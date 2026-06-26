@@ -1,5 +1,8 @@
 failedRemote.csv
 outputRemote.csv
+output.csv
+failed.csv
+
 unprepared_questions.csv
 .idea/
 **/__pycache__/
