@@ -2,6 +2,7 @@ failedRemote.csv
 outputRemote.csv
 output.csv
 failed.csv
+chrome_bot/Default/Cache/
 
 unprepared_questions.csv
 .idea/
